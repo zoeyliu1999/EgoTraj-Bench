@@ -19,6 +19,9 @@ results/
 wandb/
 checkpoints/
 
+# Local MoFlow reproduction checkout, including its data and training artifacts
+/third_party/MoFlow/
+
 # IDE
 .vscode/
 .idea/

@@ -317,7 +317,7 @@ Checkpoints are hosted on HuggingFace under
 | BiFlow | T2FPV-ETH | zara1 | `T2FPV-zara1` | 0.42 | 0.58 | [HF](https://huggingface.co/datasets/ZoeyLIU1999/EgoTraj-Bench/tree/main/models/T2FPV-zara1) |
 | BiFlow | T2FPV-ETH | zara2 | `T2FPV-zara2` | 0.50 | 0.62 | [HF](https://huggingface.co/datasets/ZoeyLIU1999/EgoTraj-Bench/tree/main/models/T2FPV-zara2) |
 
-<sub><sup>†</sup> Updated for the current release of the EgoTraj-TBD data. The previously reported numbers for this fold (0.19 ADE / 0.27 FDE, K=20) were obtained on an earlier dataset version and are **outdated**; training from scratch with the currently released data and code yields ≈ 0.300 ADE / 0.440 FDE. These weights are served from `models/EgoTraj-TBD/models-v1.1/`, with the superseded ones archived at `models/EgoTraj-TBD/models-legacy/`.</sub>
+<sub><sup>†</sup> Updated for the current release of the EgoTraj-TBD data. The previously reported numbers for this fold (0.19 ADE / 0.27 FDE, K=20) were obtained on an earlier dataset version and are **outdated**; training from scratch with the currently released data and code yields ≈ 0.2997 ADE / 0.4403 FDE. These weights are served from `models/EgoTraj-TBD/models-v1.1/`, with the superseded ones archived at `models/EgoTraj-TBD/models-legacy/`. The MoFlow baseline retrained on the same v1.1 data achieves ≈ 0.3155 minADE@20 / 0.4505 minFDE@20.</sub>
 
 **This affects the absolute values on EgoTraj-TBD only and does not change the paper's conclusions: BiFlow still outperforms the compared methods, consistent with all five T2FPV-ETH splits.**
 
